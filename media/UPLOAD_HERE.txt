@@ -1,0 +1,2 @@
+Drop your photos and video clips in this folder (each file under 25 MB for GitHub web upload).
+You can delete this file once you've uploaded your media, or leave it — it won't affect the reel.
